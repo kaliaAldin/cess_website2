@@ -1,0 +1,27 @@
+{
+  "ticker_1": {
+    "text": "Latest Updates · New Research Outputs · Extractivism Studies · Environmental Justice · Community Report"
+  },
+  "ticker_2": {
+    "segments": [
+      {
+        "type": "text",
+        "value": "New Publication:"
+      },
+      {
+        "type": "link",
+        "label": "Under the Surface",
+        "url": "#publications"
+      },
+      {
+        "type": "text",
+        "value": " - New blog Article: "
+      },
+      {
+        "type": "link",
+        "label": "Heglig: Between War and Accommodation",
+        "url": "/blog/1"
+      }
+    ]
+  }
+}
